@@ -1,0 +1,288 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: #1a1d2e;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+.main-container {
+    background: #22263a;
+    width: 100%;
+    max-width: 650px;
+    padding: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+
+
+.header-section {
+    background: linear-gradient(135deg, #2d3250 0%, #22263a 100%);
+    padding: 35px 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.app-title {
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #a0a5ba;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+
+.input-box {
+    padding: 30px;
+    background: #22263a;
+}
+
+.input-wrapper {
+    margin-bottom: 20px;
+}
+
+.input-wrapper label {
+    display: block;
+    color: #a0a5ba;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    color: #ffffff;
+    background: #1a1d2e;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+.input-box input::placeholder,
+.input-box textarea::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: #5b8def;
+    background: #1e2133;
+}
+
+.input-box textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+#addBtn {
+    width: 100%;
+    padding: 16px;
+    background: #5b8def;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+    text-transform: uppercase;
+}
+
+#addBtn:hover {
+    background: #4a7cde;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(91, 141, 239, 0.3);
+}
+
+#addBtn:active {
+    transform: translateY(0);
+}
+
+
+#notes-list {
+    margin-top: 0;
+    padding: 20px;
+    list-style: none;
+}
+
+
+.note-item {
+    background: #2d3250;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #5b8def;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.note-item:hover {
+    background: #333856;
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.note-content {
+    flex: 1;
+}
+
+.note-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 19px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.note-content p {
+    margin: 0;
+    font-size: 15px;
+    padding: 12px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    background: #1a1d2e;
+    color: #c4c8db;
+    line-height: 1.6;
+}
+
+
+.note-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.edit-btn {
+    background: #3b9b6d;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.edit-btn:hover {
+    background: #2f8a5d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(59, 155, 109, 0.3);
+}
+
+.edit-btn:active {
+    transform: translateY(0);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background: #e05252;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.delete-btn:hover {
+    background: #d04242;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(224, 82, 82, 0.3);
+}
+
+.delete-btn:active {
+    transform: translateY(0);
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 15px;
+    }
+
+    .app-title {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    .input-box {
+        padding: 20px;
+    }
+
+    .note-item {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+    }
+
+    .note-content {
+        width: 100%;
+    }
+
+    .note-actions {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        flex: 1;
+        padding: 12px;
+    }
+}
+
+
